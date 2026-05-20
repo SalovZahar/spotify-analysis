@@ -5,3 +5,6 @@ outputs/
 data/*.csv
 .ipynb_checkpoints/
 .DS_Store
+.idea/
+venv/
+img*.png
